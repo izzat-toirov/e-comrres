@@ -11,7 +11,11 @@ async function bootstrap() {
     whitelist: true,
     transform: true,
   }));
-  app.enableCors();
+  app.enableCors({
+    origin: true, // Allow any origin (reflects the request origin)
+    methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
+    credentials: true,
+  });
 
   // Serve static files
   app.useStaticAssets(join(__dirname, '..', 'public'), {

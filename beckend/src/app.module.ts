@@ -12,6 +12,7 @@ import { UploadModule } from './upload/upload.module';
 import { AddressesModule } from './addresses/addresses.module';
 import { ReviewsModule } from './reviews/reviews.module';
 import { TelegramModule } from './telegram/telegram.module';
+import { OllamaModule } from './ollama/ollama.module';
 
 @Module({
   imports: [
@@ -28,6 +29,7 @@ import { TelegramModule } from './telegram/telegram.module';
     AddressesModule,
     ReviewsModule,
     TelegramModule,
+    OllamaModule,
   ],
   controllers: [],
   providers: [],
